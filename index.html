@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0d12" />
+  <meta name="description" content="VAULT — a free early-access Windows money-management preview with VELA assistance." />
+  <title>VAULT | Your Money. Your Space.</title>
+  <style>
+    :root{--bg:#090b10;--panel:#141720;--edge:#34313a;--gold:#e1bc72;--cream:#f6f0e4;--muted:#a8a4ac;--soft:#1e2029}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse 85% 40% at 55% -5%,#40311d 0%,#13151b 52%,#090b10 100%);color:var(--cream);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit}header{max-width:1180px;margin:auto;padding:26px 30px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{font-weight:800;font-size:26px;letter-spacing:.12em;color:var(--gold)}.brand span{font-size:21px;margin-right:10px}.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-size:12px;font-weight:800}
+    .navlink{font-size:14px;color:var(--muted);text-decoration:none}.navlink:hover{color:var(--cream)}main{max-width:1180px;margin:auto;padding:10px 30px 60px}
+    .hero{padding:96px 0 90px;max-width:880px}.hero h1{font-size:clamp(44px,7vw,88px);line-height:1.07;letter-spacing:-.055em;margin:18px 0 24px;font-weight:750}.hero h1 em{font-style:normal;color:var(--gold)}
+    .lead{max-width:670px;color:#c4c0c7;font-size:clamp(17px,2vw,21px);line-height:1.7}.actions{display:flex;flex-wrap:wrap;gap:15px;margin-top:34px;align-items:center}
+    .button{background:var(--gold);border:1px solid var(--gold);color:#15130f;text-decoration:none;border-radius:11px;padding:15px 24px;font-weight:800;display:inline-flex;gap:10px;align-items:center;justify-content:center;min-height:54px;transition:transform .15s ease}
+    .button:hover:not([aria-disabled="true"]){transform:translateY(-2px)}.button[aria-disabled="true"]{background:#39342b;color:#b9ad98;border-color:#5a4e3b;cursor:not-allowed}
+    .ghost{border:1px solid #60513c;border-radius:11px;padding:15px 24px;text-decoration:none;font-weight:700;min-height:54px;display:inline-flex;align-items:center}
+    .small{color:var(--muted);font-size:13px;margin-top:17px}.section-head{font-size:34px;line-height:1.2;letter-spacing:-.03em;margin:0 0 28px}
+    .features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.feature{background:linear-gradient(155deg,#1b1d25,#12141b);border:1px solid var(--edge);border-radius:17px;padding:28px;min-height:205px}
+    .symbol{font-size:25px;color:var(--gold)}h3{font-size:19px;margin:15px 0 9px}.feature p{color:var(--muted);font-size:14px;margin:0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:80px}.panel{border:1px solid var(--edge);border-radius:17px;background:#15171f;padding:30px}.panel p,.panel li{color:var(--muted)}.panel ul{padding-left:20px}
+    .notice{margin:72px 0 30px;border:1px solid #78613a;border-radius:16px;padding:25px 28px;background:#241e16}.notice strong{color:#f0c982}.notice p{color:#d3c7b5;margin-bottom:0}
+    footer{border-top:1px solid var(--edge);padding:28px 30px 45px;max-width:1180px;margin:auto;color:var(--muted);font-size:13px;display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}
+    @media(max-width:750px){.hero{padding:65px 0}.features,.split{grid-template-columns:1fr}.split{margin-top:40px}header,main,footer{padding-left:20px;padding-right:20px}}
+  </style>
+</head>
+<body>
+<header><div class="brand"><span>◆</span>VAULT</div><a class="navlink" href="#features">Explore features</a></header>
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="eyebrow">✦ Windows desktop · Free public beta</div>
+    <h1 id="hero-title">Your money.<br /><em>Your space.</em></h1>
+    <p class="lead">Meet VAULT: a Midnight Gold desktop money-management preview. Organize transactions, budgets, bills and savings goals, and ask VELA to help you record everyday spending.</p>
+    <div class="actions">
+      <a class="button" id="download" aria-disabled="true" href="#release-status">Windows download — coming soon</a>
+      <a class="ghost" id="release-link" href="#release-status">Release information</a>
+    </div>
+    <p class="small" id="release-status" role="status">Version 4.2.2 · Early Access Beta · Installer link activates after build and testing.</p>
+  </section>
+  <section id="features" aria-labelledby="features-title">
+    <div class="eyebrow">Built for everyday money tracking</div>
+    <h2 class="section-head" id="features-title">Everything in one place.</h2>
+    <div class="features">
+      <article class="feature"><div class="symbol">◈</div><h3>Transactions & budgets</h3><p>Record expenses and income, then organize spending with monthly category budgets.</p></article>
+      <article class="feature"><div class="symbol">✧</div><h3>VELA assistant</h3><p>Tell VELA what you spent or earned. Review the details and confirm before she records changes.</p></article>
+      <article class="feature"><div class="symbol">◇</div><h3>Bills & savings</h3><p>Track upcoming bills and savings goals in your personal desktop workspace.</p></article>
+      <article class="feature"><div class="symbol">▥</div><h3>Stocks & crypto</h3><p>Follow markets and watchlists. Quotes are informational and may be delayed or unavailable.</p></article>
+      <article class="feature"><div class="symbol">⌑</div><h3>Local accounts</h3><p>Create an account on your computer without signing up for an external email service.</p></article>
+      <article class="feature"><div class="symbol">✦</div><h3>Premium preview</h3><p>Explore the Premium plans inside VAULT. Paid subscriptions are not active in this beta.</p></article>
+    </div>
+  </section>
+  <section class="split" aria-label="Requirements and notes">
+    <div class="panel"><div class="eyebrow">Get started</div><h2>Built for Windows.</h2><p>The Windows installer does not require Python or Thonny. For VELA's conversational local AI, install Ollama and a compatible model separately. Basic transaction commands work without Ollama.</p></div>
+    <div class="panel"><div class="eyebrow">Early access</div><h2>Help shape VAULT.</h2><p>This is a work in progress. Features may change and bugs may occur. Keep backups, use sample data, and share feedback through the project's support channel once available.</p></div>
+  </section>
+  <aside class="notice" aria-label="Important beta notice"><strong>⚠ Early development warning</strong><p>VAULT's financial databases are stored locally and are <strong>not encrypted</strong>. There is no cloud sync, automatic cloud backup or online password reset. Use fictional/sample data for the beta. VAULT is not a bank or financial adviser and cannot transfer money.</p></aside>
+</main>
+<footer><span>◆ VAULT · Version 4.2.2 Public Beta</span><span>Free preview · Premium coming soon · Local-only data</span><a id="support-link" href="#release-status">Support information</a></footer>
+<script>
+  // PUBLISHER: After your Windows installer passes testing and is uploaded
+  // to a published GitHub Release, paste its EXACT copied asset URL below.
+  const RELEASE_DOWNLOAD_URL = '';
+  const RELEASE_PAGE_URL = '';
+  const SUPPORT_URL = '';
+  const download = document.getElementById('download');
+  const release = document.getElementById('release-link');
+  const support = document.getElementById('support-link');
+  if (/^https:\/\/github\.com\//.test(RELEASE_DOWNLOAD_URL)) {
+    download.href = RELEASE_DOWNLOAD_URL;
+    download.removeAttribute('aria-disabled');
+    download.textContent = '↓ Download VAULT for Windows';
+    document.getElementById('release-status').textContent = 'VAULT 4.2.2 · Free Windows public beta · Verify the release checksum before installing.';
+  } else {
+    download.addEventListener('click', e => e.preventDefault());
+  }
+  if (/^https:\/\//.test(RELEASE_PAGE_URL)) release.href = RELEASE_PAGE_URL;
+  if (/^https:\/\//.test(SUPPORT_URL)) support.href = SUPPORT_URL;
+</script>
+</body>
+</html>
